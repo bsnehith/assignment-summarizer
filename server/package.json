@@ -1,0 +1,19 @@
+{
+  "name": "assignment-summarizer-server",
+  "version": "1.0.0",
+  "description": "Backend API for assignment summarizer",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^5.1.0",
+    "openai": "^6.7.0",
+    "zod": "^4.3.6"
+  }
+}
